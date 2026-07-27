@@ -1,0 +1,98 @@
+<section class="contact-section">
+
+    <div class="contact-container">
+
+        <!-- Left Side -->
+
+        <div class="contact-info">
+
+            <span class="sub-title">CONTACT US</span>
+
+            <h2>
+                Feel free to get in touch with experts
+            </h2>
+
+            <div class="contact-item">
+
+                <div class="icon">
+                    📞
+                </div>
+
+                <div>
+
+                    <h3>+91 98765 43210</h3>
+
+                    <p>support@veereshinsurance.com</p>
+
+                </div>
+
+            </div>
+
+            <div class="address">
+
+                <p>
+                    Veeresh Insurance Pvt Ltd
+                </p>
+
+                <p>
+                    Bengaluru, Karnataka, India
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="contact-form">
+
+            <form [formGroup]="contactForm"
+                  (ngSubmit)="sendMessage()">
+
+                <div class="row">
+
+                    <input
+                        type="text"
+                        placeholder="Your Name"
+                        formControlName="name">
+
+                    <input
+                        type="email"
+                        placeholder="Email Address"
+                        formControlName="email">
+
+                </div>
+
+                <div class="row">
+
+                    <input
+                        type="text"
+                        placeholder="Phone Number"
+                        formControlName="mobile">
+
+                    <input
+                        type="text"
+                        placeholder="Subject"
+                        formControlName="subject">
+
+                </div>
+
+                <textarea
+                    rows="8"
+                    placeholder="Write your message..."
+                    formControlName="message">
+                </textarea>
+
+                <button type="submit">
+
+                    Send a Message
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>

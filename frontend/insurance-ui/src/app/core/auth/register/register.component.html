@@ -1,0 +1,33 @@
+<div class="container mt-5">
+  <div class="card p-4 shadow">
+    <h3 class="text-center mb-4">Register</h3>
+    <form [formGroup]="registerForm" (ngSubmit)="register()">
+      <div class="mb-3">
+        <label>First Name</label>
+        <input type="text" class="form-control" formControlName="firstName">
+      </div>
+
+      <div class="mb-3">
+        <label>Last Name</label>
+        <input type="text" class="form-control" formControlName="lastName">
+      </div>
+
+      <div class="mb-3">
+        <label>Email</label>
+        <input type="email" class="form-control" formControlName="email">
+      </div>
+
+      <div class="mb-3">
+        <label>Mobile</label>
+        <input type="text" class="form-control" formControlName="mobile">
+      </div>
+
+      <div class="mb-3">
+        <label>Password</label>
+        <input type="password" class="form-control" formControlName="password">
+      </div>
+
+      <button type="submit" class="btn btn-success w-100">Register</button>
+    </form>
+  </div>
+</div>

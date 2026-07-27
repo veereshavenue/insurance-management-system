@@ -1,0 +1,103 @@
+.navbar{
+
+    background:white;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+
+}
+
+.container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding: 10px;
+
+}
+
+.logo img{
+
+    width:auto;
+    height:45px
+
+}
+
+.menu{
+
+    display:flex;
+
+    gap:35px;
+
+    list-style:none;
+
+}
+
+.menu a{
+
+    text-decoration:none;
+
+    color:#003049;
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+.actions{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.search-btn{
+
+    border:none;
+
+    background:none;
+
+    font-size:22px;
+
+}
+
+.login-btn{
+
+    background:white;
+
+    border:2px solid #0dcaf0;
+
+    color:#0dcaf0;
+
+    padding:10px 18px;
+
+    border-radius:5px;
+
+}
+
+.register-btn{
+
+    background:#0dcaf0;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:5px;
+
+}
+
+dl, ol, ul {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}

@@ -1,0 +1,103 @@
+<div class="quote-container">
+
+    <div class="quote-card">
+
+        <h2>Get Your Free Quote</h2>
+
+        <p class="subtitle">
+            Fill out the quick form below, and our team will reach out with your custom rates.
+        </p>
+
+        <form [formGroup]="quoteForm" (ngSubmit)="submitQuote()">
+
+            <!-- Full Name -->
+
+            <div class="form-group">
+
+                <label>Full Name <span>*</span></label>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    formControlName="fullName"
+                    placeholder="John Doe">
+
+            </div>
+
+            <!-- Email -->
+
+            <div class="form-group">
+
+                <label>Email Address <span>*</span></label>
+
+                <input
+                    type="email"
+                    class="form-control"
+                    formControlName="email"
+                    placeholder="john@example.com">
+
+            </div>
+
+            <!-- Mobile -->
+
+            <div class="form-group">
+
+                <label>Phone Number <span>*</span></label>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    formControlName="mobile"
+                    placeholder="9876543210">
+
+            </div>
+
+            <!-- Insurance Type -->
+
+            <div class="form-group">
+
+                <label>Type of Insurance <span>*</span></label>
+
+                <select
+                    class="form-control"
+                    formControlName="insuranceType">
+
+                    <option value="">Select Insurance</option>
+
+                    <option value="Health">
+                        Health Insurance
+                    </option>
+
+                    <option value="Life">
+                        Life Insurance
+                    </option>
+
+                    <option value="Motor">
+                        Vehicle Insurance
+                    </option>
+
+                    <option value="Travel">
+                        Travel Insurance
+                    </option>
+
+                    <option value="Home">
+                        Home Insurance
+                    </option>
+
+                </select>
+
+            </div>
+
+            <button
+                class="btn btn-primary w-100"
+                type="submit">
+
+                Request Quote
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
